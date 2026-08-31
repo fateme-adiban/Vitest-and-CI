@@ -1,6 +1,6 @@
 # Testing in React with Vitest and React Testing Library
 
-Welcome to the **Testing in React with Vitest and React Testing Library** project! This repository accompanies a comprehensive tutorial that guides you through setting up and writing effective tests for your React applications using **Vitest** and **React Testing Library**. Whether you're a beginner or an experienced developer, this project will help you ensure your React components are robust, maintainable, and bug-free.
+Welcome to the **Testing in React with Vitest and React Testing Library** project! This repository accompanies a comprehensive tutorial that guides you through setting up and writing effective tests for your React applications using **Vitest** and **React Testing Library**.
 
 ## Features
 
@@ -40,7 +40,6 @@ The coverage report will be available in the `coverage/` directory.
 - **Keep Tests Isolated:** Ensure that each test runs independently to avoid flaky tests.
 - **Use Descriptive Test Names:** Clearly describe what each test is verifying.
 - **Leverage `describe` Blocks:** Group related tests for better organization and readability.
-- **Mock External Dependencies:** Use Vitest’s mocking capabilities to simulate API calls and other external interactions.
 - **Focus on User Interactions:** Test components from the user’s perspective to ensure the UI behaves as expected.
 - **Maintain a Consistent Structure:** Organize your tests in a manner that scales with your project’s growth.
 
