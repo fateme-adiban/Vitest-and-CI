@@ -1,7 +1,5 @@
 # Testing in React with Vitest and React Testing Library
 
-## Overview
-
 Welcome to the **Testing in React with Vitest and React Testing Library** project! This repository accompanies a comprehensive tutorial that guides you through setting up and writing effective tests for your React applications using **Vitest** and **React Testing Library**. Whether you're a beginner or an experienced developer, this project will help you ensure your React components are robust, maintainable, and bug-free.
 
 ## Features
@@ -12,51 +10,6 @@ Welcome to the **Testing in React with Vitest and React Testing Library** projec
 - **Organized Project Structure:** Keeps tests maintainable and easy to navigate.
 - **Mocking with Vitest:** Efficiently mock API calls and external dependencies.
 - **Custom Hooks Testing:** Ensure your custom React hooks work as intended.
-
-## Project Structure
-
-```
-react-vitest-testing-tutorial/
-├── node_modules/
-├── public/
-│   └── index.html
-├── src/
-│   ├── components/
-│   │   ├── Greeting.jsx
-│   │   ├── Greeting.test.jsx
-│   │   ├── Counter.jsx
-│   │   ├── Counter.test.jsx
-│   │   ├── UserProfile.jsx
-│   │   └── UserProfile.test.jsx
-│   ├── hooks/
-│   │   ├── useCounter.js
-│   │   └── useCounter.test.js
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-├── vitest.config.js
-├── vitest.setup.js
-├── package.json
-├── README.md
-└── ...other config files
-```
-
-- **components/**: Contains React components and their corresponding test files.
-- **hooks/**: Contains custom React hooks and their tests.
-- **vitest.config.js**: Configuration file for Vitest.
-- **vitest.setup.js**: Setup file to configure Vitest with Jest-DOM matchers.
-
-## Running the Application
-
-To start the development server:
-
-Using npm:
-
-```bash
-npm run dev
-```
-
-Open your browser and navigate to [http://localhost:5173](http://localhost:5173) to see the running application.
 
 ## Running Tests
 
